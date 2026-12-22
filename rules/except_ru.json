@@ -5,7 +5,7 @@
       "geosite:category-ads-all"
     ],
     "enabled": true,
-    "remarks": "Block Ads"
+    "remarks": "Block ads"
   },
   {
     "outboundTag": "direct",
