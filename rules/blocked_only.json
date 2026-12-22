@@ -5,7 +5,7 @@
       "geosite:category-ads-all"
     ],
     "enabled": true,
-    "remarks": "Block Ads"
+    "remarks": "Block ads"
   },
   {
     "outboundTag": "direct",
@@ -44,11 +44,11 @@
     "domain": [
       "geosite:ru-blocked",
       "geosite:discord",
-      "geosite:telegram",
-      "geosite:whatsapp",
       "geosite:google-gemini",
       "geosite:roblox",
-      "geosite:supercell"
+      "geosite:supercell",
+      "geosite:telegram",
+      "geosite:whatsapp"
     ],
     "enabled": true,
     "remarks": "Proxy domains"
