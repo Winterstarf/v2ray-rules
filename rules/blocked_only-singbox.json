@@ -29,11 +29,11 @@
       "geoip-ru-blocked",
       "geosite-ru-blocked",
       "geosite-discord",
-      "geosite-telegram",
-      "geosite-whatsapp",
       "geosite-google-gemini",
       "geosite-roblox",
-      "geosite-supercell"
+      "geosite-supercell",
+      "geosite-telegram",
+      "geosite-whatsapp"
     ]
   }
 ]
